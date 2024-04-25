@@ -223,7 +223,7 @@
             }));
             break;
 
-            case "searXNG":
+            case "searxng":
               const searXNGUrl = `${SEARXNG_BASE_URL}/search?q=${encodeURIComponent(
                     query
                 )}&category=general&format=json`;
@@ -352,7 +352,7 @@
           }));
           break;
         
-          case "searXNG":
+          case "searxng":
             const searXNGUrl = `${SEARXNG_BASE_URL}/search?q=${encodeURIComponent(
               query
           )}&category=news&format=json`;
